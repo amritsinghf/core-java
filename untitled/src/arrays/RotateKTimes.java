@@ -5,7 +5,7 @@ public class RotateKTimes {
         int num = 12345678;
 
         int k = 4;
-        
+
         int rotateNumber = rotateKTime(num, k);
         System.out.println(rotateNumber);
     }
@@ -18,7 +18,9 @@ public class RotateKTimes {
         }
 
         k = k % digit;
-
+        if(k < 0){
+            k = k + digit;
+        }
         int div = 1;
         int mul = 1;
 
