@@ -16,6 +16,7 @@ public class TargetArray {
 
         int [] newArray = new int [nums.length];
 
+        
         for (int i = 0; i < nums.length; i++) {
             int indexVal = index[i];
             int numVal = nums[i];
